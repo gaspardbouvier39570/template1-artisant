@@ -1,0 +1,7 @@
+/*
+  Content-Encoding: br
+  Content-Encoding: gzip
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: default-src 'self'; img-src *; script-src 'self'; style-src 'self' 'unsafe-inline';

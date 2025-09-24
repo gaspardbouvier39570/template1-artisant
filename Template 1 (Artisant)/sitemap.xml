@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Page d'accueil -->
+  <url>
+    <loc>https://template1-artisant.netlify.app/</loc>
+    <priority>1.0</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+  <!-- Mentions légales -->
+  <url>
+    <loc>https://template1-artisant.netlify.app/mentions-legales.html</loc>
+    <priority>0.2</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <!-- Conditions générales de vente -->
+  <url>
+    <loc>https://template1-artisant.netlify.app/conditions-generales-de-vente.html</loc>
+    <priority>0.2</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <!-- Politique de confidentialité -->
+  <url>
+    <loc>https://template1-artisant.netlify.app/politique-de-confidentialite.html</loc>
+    <priority>0.2</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+</urlset>

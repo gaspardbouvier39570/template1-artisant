@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jean Dupont — Peintre Décorateur</title>
+  <link rel="icon" type="image/x-icon" href="icon.png">
+  <meta name="description" content="Peintre décorateur professionnel à Lyon — Rénovation intérieure et extérieure, peinture décorative, conseils couleurs personnalisés.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style> body { font-family: system-ui, -apple-system, sans-serif; } </style>
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <a href="#main" class="skip-link">Aller au contenu</a>
+
+  <div class="site">
+    <header class="site-header" id="site-header">
+      <div class="container site-header__inner">
+        <div class="brand">
+          <div class="brand__logo" id="logoButton" role="button" tabindex="0" aria-label="Retourner en haut de la page" title="Retourner en haut">
+            <img src="logo.svg" alt="logo">
+          </div>
+          <div>
+            <div class="brand__title">Jean Dupont</div>
+            <div class="brand__subtitle muted">Peintre Décorateur</div>
+          </div>
+        </div>
+
+        <nav class="main-nav" aria-label="Navigation principale">
+          <ul>
+            <li><a href="#section-1">Accueil</a></li>
+            <li><a href="#section-2">Services</a></li>
+            <li><a href="#section-3">Réalisations</a></li>
+            <li><a href="#section-4">Savoir-faire</a></li>
+            <li><a href="#testimonials">Avis</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-controls="mobileMenu" aria-expanded="false" aria-label="Ouvrir le menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="#111827" stroke-width="1.6" stroke-linecap="round"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobileMenu" aria-hidden="true">
+        <div class="container">
+          <ul>
+            <li><a href="#section-1">Accueil</a></li>
+            <li><a href="#section-2">Services</a></li>
+            <li><a href="#section-3">Réalisations</a></li>
+            <li><a href="#section-4">Savoir-faire</a></li>
+            <li><a href="#testimonials">Avis</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main class="home-main" id="main">
+      <section class="hero container" id="section-1">
+        <div class="container">
+          <div class="hero__inner">
+            <h1>Votre peintre décorateur de confiance à Lyon</h1>
+            <p class="mb-1">Spécialiste en rénovation intérieure et extérieure • Lyon et environs • Conseils couleurs personnalisés</p>
+
+            <div class="hero__stats fade-in fade-in-delay">
+              <div class="stat">
+                <span class="stat-number">15+</span>
+                <div class="stat-label">années d'expérience</div>
+              </div>
+              <div class="stat">
+                <span class="stat-number">450+</span>
+                <div class="stat-label">projets réalisés</div>
+              </div>
+              <div class="stat">
+                <span class="stat-number">96%</span>
+                <div class="stat-label">clients satisfaits</div>
+              </div>
+            </div>
+
+            <div>
+              <a class="cta" href="#contact">Demander un devis gratuit</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="section-2">
+        <div class="section__wrap">
+          <div class="section__media">
+            <img src="service.jpg" alt="Services de peinture professionnelle" loading="lazy">
+          </div>
+          <div class="section__content">
+            <h2>Nos Services Peinture</h2>
+            <p>Nous vous accompagnons dans tous vos projets de peinture, de la rénovation complète aux finitions décoratives les plus raffinées.</p>
+            <ul>
+              <li>Peinture intérieure (murs, plafonds, boiseries)</li>
+              <li>Peinture extérieure (façades, volets, portails)</li>
+              <li>Techniques décoratives (patines, effets matières)</li>
+              <li>Pose de papier peint et revêtements muraux</li>
+              <li>Conseils couleurs et harmonies chromatiques</li>
+              <li>Rénovation de menuiseries anciennes</li>
+            </ul>
+            <p><strong>Devis gratuit et personnalisé</strong> • Matériaux de qualité professionnelle • Garantie décennale</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt container" id="section-3">
+        <div class="section__wrap">
+          <div class="section__media">
+            <img src="realisation.jpg" alt="Nos réalisations de peinture" loading="lazy">
+          </div>
+          <div class="section__content">
+            <h2>Nos Dernières Réalisations</h2>
+            <p>Découvrez quelques-uns de nos projets récents qui témoignent de notre expertise et de notre attention aux détails.</p>
+            <ul>
+              <li>Rénovation complète maison bourgeoise Vieux Lyon</li>
+              <li>Peinture décorative restaurant "Carmelo"</li>
+              <li>Façade historique centre-ville de Lyon</li>
+              <li>Appartements neufs résidence "Les Jardins"</li>
+              <li>Bureaux entreprise locale (technique industrielle)</li>
+            </ul>
+            <p>Chaque projet est unique et bénéficie d'une approche personnalisée, du choix des couleurs à la finition finale.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="section-4">
+        <div class="section__wrap">
+          <div class="section__media">
+            <img src="savoirfaire.jpg" alt="Notre savoir-faire artisanal" loading="lazy">
+          </div>
+          <div class="section__content">
+            <h2>Notre Savoir‑faire</h2>
+            <p>Formé aux techniques traditionnelles et aux innovations modernes, nous privilégions la qualité et la durabilité dans chaque intervention.</p>
+            <ul>
+              <li>Formation continue aux nouvelles techniques</li>
+              <li>Utilisation de peintures écologiques et durables</li>
+              <li>Respect des délais et du budget convenu</li>
+              <li>Protection soignée de votre mobilier</li>
+              <li>Nettoyage complet du chantier</li>
+              <li>Suivi et conseils d'entretien</li>
+            </ul>
+            <p><strong>Certifié RGE</strong> • <strong>Assurance décennale</strong> • <strong>Artisan local depuis 2008</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials" id="testimonials">
+        <div class="container">
+          <div class="text-center" style="margin-bottom: 3rem;">
+            <h2 style="margin: 0 0 1rem;">Ce que disent nos clients</h2>
+            <p class="muted" style="margin: 0;">Leur satisfaction est notre meilleure récompense</p>
+          </div>
+
+          <div class="testimonials__grid">
+            <div class="testimonial">
+              <div class="testimonial__quote">
+                "Jean a rénové entièrement notre salon. Un travail impeccable, des conseils judicieux sur les couleurs, et une propreté exemplaire. Je recommande vivement !"
+              </div>
+              <div class="testimonial__author">
+                <div class="testimonial__avatar">MC</div>
+                <div class="testimonial__info">
+                  <h4>Marie-Claire Dubois</h4>
+                  <p>Villeurbanne</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial">
+              <div class="testimonial__quote">
+                "Professionnel sérieux et à l'écoute. La peinture de notre façade a redonné vie à notre maison. Prix correct et délais respectés."
+              </div>
+              <div class="testimonial__author">
+                <div class="testimonial__avatar">JL</div>
+                <div class="testimonial__info">
+                  <h4>Jean-Luc Martin</h4>
+                  <p>Chaponnay</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial">
+              <div class="testimonial__quote">
+                "Excellent travail sur nos bureaux. Jean a su proposer des couleurs qui correspondent parfaitement à notre image d'entreprise moderne."
+              </div>
+              <div class="testimonial__author">
+                <div class="testimonial__avatar">SP</div>
+                <div class="testimonial__info">
+                  <h4>Sophie Perrin</h4>
+                  <p>Maire de Lyon</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact container" id="contact">
+        <h2>Contactez‑nous</h2>
+        <p class="muted">Remplissez le formulaire ci‑dessous pour recevoir votre devis gratuit ou appelez-nous directement.</p>
+
+        <div class="contact__grid">
+          <form id="contactForm" action="https://formspree.io/f/mzzjbwyz" method="POST">
+  <input type="hidden" name="_subject" value="Nouveau message — Jean Dupont Peinture">
+  <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+            <label for="name">Prénom et Nom</label>
+            <input id="name" name="name" type="text" required placeholder="Paul Robert">
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="paul.robert@exemple.com">
+
+            <label for="subject">Objet</label>
+            <select id="subject" name="subject" required>
+              <option value="" disabled selected>Choisissez l'objet de votre demande</option>
+              <option value="interieur">Peinture intérieure</option>
+              <option value="exterieur">Peinture extérieure / Façade</option>
+              <option value="decoratif">Peinture décorative / Effets</option>
+              <option value="papier-peint">Papier peint / Revêtements</option>
+              <option value="renovation">Rénovation complète</option>
+              <option value="conseil">Conseil couleurs</option>
+              <option value="devis">Demande de devis</option>
+              <option value="autre">Autre demande</option>
+            </select>
+
+            <label for="message">Décrivez votre projet</label>
+            <textarea id="message" name="message" required placeholder="Décrivez votre demande ici..."></textarea>
+
+            <button class="btn cta" type="submit">Envoyer ma demande</button>
+            <div id="formStatus" class="form-status" role="status" aria-live="polite" style="display:none;"></div>
+          </form>
+
+          <aside>
+            <h3>Informations pratiques</h3>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">📞</div>
+              <div class="contact-info-content">
+                <h4>Téléphone</h4>
+                <p><strong>03 00 00 00 00</strong></p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">📍</div>
+              <div class="contact-info-content">
+                <h4>Zone d'intervention</h4>
+                <p><strong>Lyon et 50km</strong></p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">⏰</div>
+              <div class="contact-info-content">
+                <h4>Disponibilité</h4>
+                <p><strong>Lun-Ven 8h-18h</strong></p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">💰</div>
+              <div class="contact-info-content">
+                <h4>Devis</h4>
+                <p><strong>Gratuit et sans engagement</strong></p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div style="padding: 0 20px; text-align: center;"><strong>RAPPEL !</strong> Ce site est un exemple. Les données affichées sont fictives ou libres de droit. Merci de ne pas les utiliser à des fins réelles.</div><br>
+
+      <div class="container footer-grid">
+        <div>
+          <address>
+            <strong>Jean Dupont</strong><br>
+            15 rue des Artisans<br>
+            69000 Lyon<br>
+            <a href="tel:+33000000000">03 00 00 00 00</a> · <a href="mailto:contact@jean-dupont-peinture.fr">contact@jean-dupont-peinture.fr</a>
+            <div style="margin-top:0.5rem;font-size:0.9375rem;color:rgba(255,255,255,0.85)">N° SIRET : 123 456 789 01234</div>
+          </address>
+        </div>
+
+        <div style="text-align:right">
+          <div class="footer__legal">
+            <a href="mentions-legales.html">Mentions Légales</a>
+            <a href="conditions-generales-de-vente.html">Conditions Générales de Vente</a>
+            <a href="politique-de-confidentialite.html">Politique de Confidentialité</a>
+          </div>
+          <div class="footer__copyright">© <span id="year">2025</span> Jean Dupont Peinture</div>
+          <br>
+          <div style="margin-bottom: 1rem;">
+            <span style="color: rgba(255, 255, 255, 0.85); margin-right: 1rem;">Suivez-nous sur les réseaux</span>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Suivez-nous sur Instagram" style="color: white; text-decoration: none; transition: all 0.3s ease; display: inline-flex; align-items: center; gap: 0.5rem;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="transition: transform 0.3s ease;">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+              Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__credits">
+        Site créé par siteeka · <a href="https://siteeka.fr" target="_blank" rel="noopener noreferrer">siteeka.fr</a>
+      </div>
+    </footer>
+  </div>
+
+
+
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Jean Dupont - Peintre Décorateur",
+    "description": "Peintre décorateur professionnel spécialisé en rénovation intérieure et extérieure, peinture décorative et conseils couleurs à Lyon.",
+    "url": "https://jean-dupont-peinture.fr",
+    "telephone": "+33000000000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "15 rue des Artisans",
+      "addressLocality": "Lyon",
+      "postalCode": "69000",
+      "addressCountry": "FR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 45.7640,
+      "longitude": 4.8357
+    },
+    "areaServed": {
+      "@type": "GeoCircle",
+      "geoMidpoint": {
+        "@type": "GeoCoordinates",
+        "latitude": 45.7640,
+        "longitude": 4.8357
+      },
+      "geoRadius": "50000"
+    },
+    "serviceType": [
+      "Peinture intérieure",
+      "Peinture extérieure",
+      "Peinture décorative",
+      "Pose papier peint",
+      "Rénovation peinture"
+    ],
+    "priceRange": "€€",
+    "openingHours": "Mo-Fr 08:00-18:00",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "27"
+    }
+  }
+  </script>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
